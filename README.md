@@ -1,12 +1,16 @@
 # 病理 Micro 跑台測驗｜Block 5 合併版
 
+**[下載最新版跑台機 ZIP（Block 1、3、5＋猜題）](https://github.com/hsiehtzuchi/block5-micro-quiz/releases/latest/download/Block5_Micro_Quiz.zip)**
+
+完整解壓縮後，用電腦開啟 `Block5_Micro_Quiz.html`，在頁首切換三個 Block。
+
 從第三次 Micro 進入，上方可切換第一次（Block 1）、第二次（Block 3）、第三次（Block 5）。第三次題庫含 31 片教學片，加上挑戰版 74 題（EBM 線上玻片、NUS Pathweb、ExpertPath、PathologyOutlines、查理大學公開虛擬玻片）。作答後自動判分，看答案時可以打開整段共筆原頁和歷屆考古答案（B07–B11）。
 
 範圍：呼吸 01–08、肝膽 09–22、頭頸 23–25、胃腸胰 26–31（28 在片單標不考，單獨一類）。
 
 ## 下載與使用
 
-1. 從 [GitHub 下載合併版 ZIP](https://github.com/hsiehtzuchi/block5-micro-quiz/releases/latest/download/Block5_Micro_Quiz.zip)，完整解壓縮，並將 `blocks` 資料夾保留在同一層。
+1. 完整解壓縮上方的 ZIP，並將 `blocks` 資料夾保留在同一層。
 2. 用**電腦**的 Safari 或 Chrome 直接打開 `Block5_Micro_Quiz.html`（雙擊）。不要在 GitHub 網頁上預覽，也不要用手機開，線上玻片會被擋掉。
 3. 線上玻片需要網路。送出或看答案後可以看共筆原頁（B 鍵開關）。
 4. 範圍選單另有「模擬考」（30 片隨機 7 片，取最高 6 片）、「純考古」、「挑戰版」、「猜題」（依考古估的出題機率，只是參考）；上方分頁另有「猜題結果」，作答送出或看答案後標題旁也會顯示彩色出題機率小標籤。
